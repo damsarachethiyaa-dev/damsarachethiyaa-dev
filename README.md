@@ -105,8 +105,9 @@ Building high-performance desktop platforms, native Android apps, enterprise Jav
 
 ### Credentials
 
-14 verified credentials on [Credly](https://www.credly.com/users/chethiya-rathnasekara) & [Portfolio](https://damsarachethiyaa-dev.github.io/github-portfolio/certificates/):
+15 verified credentials on [Credly](https://www.credly.com/users/chethiya-rathnasekara) & [Portfolio](https://damsarachethiyaa-dev.github.io/github-portfolio/certificates/):
 
+- **Cisco CyberOps Associate** (Cisco Networking Academy, Nov 2026) — Security Operations (SOC), Threat Detection, Network Intrusion & Endpoint Analysis, Incident Response ([Credly](https://www.credly.com/badges/3a089529-15e8-4526-a49f-4209c8d2cd68))
 - **Google AI Professional Certificate** (Coursera) — 8 specialist courses covering AI Fundamentals, App Building, App Deployment, Data Analysis, Research & Insights, Content Creation, Brainstorming & Planning, and Writing
 - **Oracle APEX Cloud Certified Developer Professional** (Oracle University, 2025)
 - **Oracle Cloud Infrastructure (OCI) Associate Suite** — OCI Foundations, OCI AI Foundations & OCI Data Platform Foundations (2025)
