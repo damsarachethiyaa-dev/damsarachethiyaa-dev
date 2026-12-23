@@ -16,6 +16,14 @@ Building high-performance desktop platforms, native Android apps, enterprise Jav
   <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
+<a href="https://www.instagram.com/chethiya.rathnasekara">
+  <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+&nbsp;
+<a href="https://www.facebook.com/share/14veaUogyQ8/">
+  <img src="https://img.shields.io/badge/FACEBOOK-CONNECT-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
+&nbsp;
 <a href="https://www.credly.com/users/chethiya-rathnasekara">
   <img src="https://img.shields.io/badge/CREDLY-VERIFIED_BADGES-ff6b00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
 </a>
@@ -114,5 +122,5 @@ Building high-performance desktop platforms, native Android apps, enterprise Jav
 - **Aviatrix Certified Engineer — Multicloud Network Associate** (valid to Oct 2028)
 
 <div align="center">
-<sub>Based in Sri Lanka · <a href="https://damsarachethiyaa-dev.github.io/github-portfolio/cv.html">Web CV</a> · <a href="https://www.linkedin.com/in/chethiya-rathnasekara-40b0913b2/">LinkedIn</a> · <a href="mailto:damsara.chethiyaa@gmail.com">Email</a></sub>
+<sub>Based in Sri Lanka · <a href="https://damsarachethiyaa-dev.github.io/github-portfolio/cv.html">Web CV</a> · <a href="https://www.linkedin.com/in/chethiya-rathnasekara-40b0913b2/">LinkedIn</a> · <a href="https://www.instagram.com/chethiya.rathnasekara">Instagram</a> · <a href="https://www.facebook.com/share/14veaUogyQ8/">Facebook</a> · <a href="mailto:damsara.chethiyaa@gmail.com">Email</a></sub>
 </div>
