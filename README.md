@@ -1,5 +1,6 @@
 <p align="center">
 <a href="https://damsarachethiyaa-dev.github.io/github-portfolio/"><img src="assets/cards/header.svg?v=e610845f" width="100%" alt="Chethiya Rathnasekara, Software and AI Engineer"></a><br>
+<a href="https://damsarachethiyaa-dev.github.io/pixelworld/"><img src="assets/cards/pixelworld.svg?v=7b6ff84e" width="100%" alt="PixelWorld"></a><br>
 <a href="https://damsarachethiyaa-dev.github.io/github-portfolio/traders-journal/"><img src="assets/cards/traders.svg?v=b2c9b758" width="100%" alt="Traders Journal"></a><br>
 <a href="https://damsarachethiyaa-dev.github.io/github-portfolio/kairo/"><img src="assets/cards/kairo.svg?v=d9a9a103" width="100%" alt="Kairo"></a><br>
 <a href="https://damsarachethiyaa-dev.github.io/github-portfolio/payment-ledger/"><img src="assets/cards/payment-ledger.svg?v=f062655b" width="100%" alt="Payment Ledger"></a><br>
